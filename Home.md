@@ -1,3 +1,19 @@
 Procedures for using GPU compete clusters POD, NYU Hudson, etc.
 
 We will coalesce needed information to run on various GPUs
+
+## Logging on Hudson/Greene (GPUS + Singularity)
+### SSH into HPC cluster
+`
+ssh <NYU-netid>@gw.hpc.nyu.edu
+ssh <NYU-netid>@greene.hpc.nyu.edu
+`
+### Launch interactive session on GPU
+`
+srun --gres=gpu:<GPU-NAME>:1 --pty /bin/bash
+`
+### Launch Singularity container
+`
+singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
+`
+Now you are ready to launch your run your GPU code. 
