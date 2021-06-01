@@ -2,7 +2,7 @@ Procedures for using GPU compete clusters POD, NYU Hudson, etc.
 
 We will coalesce needed information to run on various GPUs
 
-## Logging on Hudson/Greene (GPUS + Singularity)
+## Logging on Hudson/Greene (GPU + Singularity)
 ### SSH into HPC cluster
 `
 ssh <NYU-netid>@gw.hpc.nyu.edu
