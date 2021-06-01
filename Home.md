@@ -33,7 +33,7 @@ singularity exec /public/apps/singularity/containers/AMD/rocm420/namd3.rocm420.u
 `
 lshw -C display
 
-## Session with Malcolm Roberts
+## 6/1/21 Session with Malcolm Roberts and Joe Schoonover
 
 hipcc-nvcc
 
@@ -44,3 +44,6 @@ HIP_PLATFORM=nvidia hipcc <your code>
 -Xcompiler=-fPIC
 
 https://developer.nvidia.com/blog/efficient-matrix-transpose-cuda-cc/`
+
+rocminfo
+
