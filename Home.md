@@ -32,4 +32,15 @@ singularity exec /public/apps/singularity/containers/AMD/rocm420/namd3.rocm420.u
 ## See the available GPUs on the system
 `
 lshw -C display
-`
+
+## Session with Malcolm Roberts
+
+hipcc-nvcc
+
+HIP_PLATFORM=nvidia hipcc <your code>
+
+-Xcompiler -fPIC
+
+-Xcompiler=-fPIC
+
+https://developer.nvidia.com/blog/efficient-matrix-transpose-cuda-cc/`
