@@ -6,6 +6,9 @@ We will coalesce needed information to run on various GPUs
 ### SSH into HPC cluster
 `
 ssh <NYU-netid>@gw.hpc.nyu.edu
+`
+<br>
+`
 ssh <NYU-netid>@greene.hpc.nyu.edu
 `
 ### Launch interactive session on GPU
