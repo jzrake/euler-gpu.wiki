@@ -17,4 +17,4 @@ srun --gres=gpu:<GPU-NAME>:1 --pty /bin/bash
 singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
 `
 <br>
-Now you are ready to launch your run your GPU code. 
+Now you are ready to run your GPU code. 
