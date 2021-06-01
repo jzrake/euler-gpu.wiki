@@ -21,3 +21,8 @@ singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin
 `
 <br>
 Now you are ready to run your GPU code. 
+
+# See the available GPUs on the system
+`
+lshw -C display
+`
