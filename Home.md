@@ -22,18 +22,13 @@ singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin
 <br>
 Now you are ready to run your GPU code. 
 
-## Logging in to POD (GPU + Singularity)
-`
+## Running on POD (GPU + Singularity)
+```bash
 ssh <POD-username>@<POD-login-node>
-`
-<br>
-`
 srun --gres=gpu:1 --pty /bin/bash
-`
-<br>
-`
+module load singularity
 singularity exec /public/apps/singularity/containers/AMD/rocm420/namd3.rocm420.ubuntu18.sif /bin/bash
-`
+```
 ## See the available GPUs on the system
 `
 lshw -C display
