@@ -26,9 +26,11 @@ Now you are ready to run your GPU code.
 `
 ssh <POD-username>@<POD-login-node>
 `
+<br>
 `
 srun --gres=gpu:1 --pty /bin/bash
 `
+<br>
 `
 singularity exec /public/apps/singularity/containers/AMD/rocm420/namd3.rocm420.ubuntu18.sif /bin/bash
 `
