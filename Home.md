@@ -4,10 +4,9 @@ This wiki is for notes from the Penguin Computing GPU Hackathon, June 1-4 2021.
 ## Running on Hudson/Greene (GPU + Singularity)
 SSH into the Greene/Hudson HPC cluster, launch an interactive session on a GPU node, and start a singularity container:
 ``` bash
-ssh <NYU-netid>@gw.hpc.nyu.edu # or
+ssh <NYU-netid>@gw.hpc.nyu.edu 
 ssh <NYU-netid>@greene.hpc.nyu.edu
 srun --gres=gpu:<GPU-NAME>:1 --pty /bin/bash
-# Andrew or Marcus, does Greene require module load singularity?
 singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
 ```
 
