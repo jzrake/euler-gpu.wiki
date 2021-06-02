@@ -38,3 +38,9 @@ HIP_PLATFORM=nvidia hipcc <your code>
 
 
 [1]: https://developer.nvidia.com/blog/efficient-matrix-transpose-cuda-cc
+
+Circular indexing can be a useful strategy
+
+rocprof can be a useful profiling. See:
+
+https://docs.google.com/document/d/1zRhy-0IaHJ1X3ghakc7lxmf2UUy8bc6xWImr2Vx-6PE/edit
