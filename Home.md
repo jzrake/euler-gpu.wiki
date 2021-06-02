@@ -1,6 +1,4 @@
-Procedures for using GPU compete clusters POD, NYU Hudson, etc.
-
-We will coalesce needed information to run on various GPUs
+Procedures for using GPU computing clusters: POD, NYU Hudson, etc.
 
 ## Logging on Hudson/Greene (GPU + Singularity)
 ### SSH into HPC cluster
