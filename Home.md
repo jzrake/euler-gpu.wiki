@@ -10,7 +10,7 @@ srun --gres=gpu:<GPU-NAME>:1 --pty /bin/bash
 singularity exec /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
 ```
 
-*** IF RUNNING HIP CODE ON NVIDIA GPU ***
+**IF RUNNING HIP CODE ON NVIDIA GPU **
 You must first bind the cuda toolkit from the host
 ```bash
 singularity exec --nv --bind /share/apps/cuda/11.1.74:/usr/local/cuda  /scratch/work/public/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
