@@ -25,6 +25,7 @@ The 2D version that uses the flux buffer goes from 260 -> 460 Mzps when
 switching to computing the flux on the fly. We are seeing a huge slow down
 when converting the 2D CUDA code to the HIP version. For example, when running
 the CUDA example at $1024^2$, we see output of roughly 1700 Mzps, and this 
-increases with larger grids. On HIP we see values of roughly 500 Mzps. 
+increases with larger grids. On HIP we see values of roughly 500 Mzps and they 
+get worse with increasing grid size. 
 
 
