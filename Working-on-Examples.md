@@ -31,9 +31,9 @@ saw the cuda speed double from 1700 -> 3400 Mzps for 8 x 8 blocks.
 
 Performance Table
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|Language/DIM   | 512           | 1024  | 
+| ------------- | ------------- |-------|
+| CUDA          | Content Cell  |       |
+| HIP           | Content Cell  |       |
 
 
