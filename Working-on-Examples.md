@@ -1,6 +1,6 @@
-## Practicing with shared memory
-# 06/03/2021
-# **1D**
+# Practicing with shared memory
+## 06/03/2021
+## **1D**
 Malcolm Roberts suggested we use cyclic (periodic) indices for the threads
 to avoid numerous branch statements. Effectively, since each thread
 ID can work on multiple cells, cyclically permuting them at the extents of
@@ -19,4 +19,9 @@ to pull
 hipDeviceSyncrhonize();
 `
 from the fold iterations. 
+
+## **2D**
+The 2D version that uses the flux buffer goes from 260 -> 460 Mzps when
+switching to computing the flux on the fly.  
+
 
