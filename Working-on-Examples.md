@@ -1,8 +1,11 @@
 ## Practicing with shared memory
 # 06/03/2021
 Malcolm Roberts suggested we use cyclic (periodic) indices for the threads
-to avoid numerous branch statements. Effectively, since since each thread
+to avoid numerous branch statements. Effectively, since each thread
 ID can work on multiple blocks, cyclically permuting them at the extents of
 the thread blocks is sufficient.  
 <br>
-Today, we are working on 
+Today, we plan to implement this method to remove the need for many branch
+statements that account for the boundaries of the thread blocks. Note that
+using shared memory in 1D will not yield more efficient results, but it is
+very efficient multi-dimensional problems. 
