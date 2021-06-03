@@ -8,5 +8,5 @@ the thread blocks is sufficient.
 Today, we plan to implement this method to remove the need for many branch
 statements that account for the boundaries of the thread blocks. Note that
 using shared memory in 1D will not yield more efficient results, but it is
-very efficient multi-dimensional problems because of fewer accesses to the
+very efficient for multi-dimensional problems because of fewer accesses to the
 global memory. 
