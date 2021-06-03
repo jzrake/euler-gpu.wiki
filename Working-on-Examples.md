@@ -13,7 +13,7 @@ global memory.
 
 On the LDS, using cyclic indexing gave a speed up of 4969 -> 5429 Mzps for an
 array size of $2^16$ elements. When pulling 
-c```
+`
 hipDeviceSyncrhonize();
-```
+`
 from the fold iterations gave a modest speed up from roughly 4700 -> 4900 Mzps. 
