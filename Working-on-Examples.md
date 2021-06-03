@@ -33,7 +33,7 @@ Performance Table
 
 |Language/DIM   | 512           | 1024  | 
 | ------------- | ------------- |-------|
-| CUDA          | Content Cell  |       |
-| HIP           | Content Cell  |       |
+| CUDA          | [fill]  Mzps  |       |
+| HIP           | 800     Mzps  |       |
 
 
