@@ -13,7 +13,7 @@ very efficient for multi-dimensional problems because of fewer accesses to the
 global memory. 
 
 On the LDS, using cyclic indexing gave a speed up of 4969 -> 5429 Mzps for an
-array size of $`2^16`$ elements. Note that to achieve $~4900$ Mzps, we needed
+array size of 2^16 elements. Note that to achieve ~4900 Mzps, we needed
 to pull 
 `
 hipDeviceSyncrhonize();
@@ -44,7 +44,7 @@ in the thread arrays.
 The 2D version that uses the flux buffer goes from 260 -> 460 Mzps when
 switching to computing the flux on the fly. We are seeing a huge slow down
 when converting the 2D CUDA code to the HIP version. For example, when running
-the CUDA example at $1024^2$, we see output of roughly 1700 Mzps, and this 
+the CUDA example at 1024^2, we see output of roughly 1700 Mzps, and this 
 increases with larger grids. On HIP we see values of roughly 500 Mzps and they 
 get worse with increasing grid size. When computing the fluxes on the fly, we
 saw the cuda speed double from 1700 -> 3400 Mzps for 8 x 8 blocks.  
