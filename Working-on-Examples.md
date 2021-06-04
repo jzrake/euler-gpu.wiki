@@ -13,7 +13,7 @@ very efficient for multi-dimensional problems because of fewer accesses to the
 global memory. 
 
 On the LDS, using cyclic indexing gave a speed up of 4969 -> 5429 Mzps for an
-array size of $2^16$ elements. Note that to achieve $~4900$ Mzps, we needed
+array size of $`2^16`$ elements. Note that to achieve $~4900$ Mzps, we needed
 to pull 
 `
 hipDeviceSyncrhonize();
