@@ -22,7 +22,7 @@ from the fold iterations.
 <br>
 [Cuda = V100, HIP = Mi50]
 <br>
-Performance Table (FPZ)
+Performance Table (FPZ) -- All speeds given in one million zones per second
 |Language/DIM   | 2$^16$   | 2$^20$  | $2^24$ |
 | ------------- | ------|-------|------|
 | CUDA          | fill  | fill  | fill |
