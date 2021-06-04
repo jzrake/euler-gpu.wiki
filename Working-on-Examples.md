@@ -44,7 +44,7 @@ saw the cuda speed double from 1700 -> 3400 Mzps for 8 x 8 blocks.
 
 Performance Table (Cuda device = V100, HIP device = Mi50)
 
-|Language/DIM   | 512     | 1024  | 2048 |
+|Language/DIM   | 512 $^2$    | 1024 $^2$ | 2048 $^2$ |
 | ------------- | --------|-------|------|
 | CUDA          | [fill]  | 3800  | 3600 |
 | HIP           | 800     | 1700  | 1700 |
