@@ -29,6 +29,7 @@ Performance Table (FPZ) -- All speeds given in one million zones per second
 | HIP           | 4969  | fill  | fill |
 
 <br>
+
 `Array_size = 2e24 total zones`
 
 `nBlocks    = 8 x 8 = 64 total blocks`
