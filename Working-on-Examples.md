@@ -25,7 +25,7 @@ from the fold iterations.
 
 `nBlocks    = 8 x 8 = 64 total blocks`
 
-`Git SHA = 7ea253e18`
+`Git SHA = 5ccebe`
 
 |Code/Machine   | V100           | P100  | Mi50 | Mi100  |
 | ------------- | -------------- |-------|------|--------| 
@@ -39,12 +39,6 @@ from the fold iterations.
 * indicates a run where the performance increased from this initial benchmark values
 * Note that the HIP language is very sensitive to the order of coalesced reads
 in the thread arrays. 
-<br>
-Performance Table (LDS)
-|Language/DIM   | 2$^16$   | 2$^20$  | 2$^24$ |
-| ------------- | ------|-------|------|
-| CUDA          | fill  | fill  | fill |
-| HIP           | 5429  | fill  | fill |
 
 ## **2D**
 The 2D version that uses the flux buffer goes from 260 -> 460 Mzps when
