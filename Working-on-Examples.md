@@ -41,9 +41,16 @@ the CUDA example at $1024^2$, we see output of roughly 1700 Mzps, and this
 increases with larger grids. On HIP we see values of roughly 500 Mzps and they 
 get worse with increasing grid size. When computing the fluxes on the fly, we
 saw the cuda speed double from 1700 -> 3400 Mzps for 8 x 8 blocks.  
-
+<br>
 Performance Table (Cuda device = V100, HIP device = Mi50)
-
+<br>
+(FPS)
+|Language/DIM   | 512 $^2$    | 1024 $^2$ | 2048 $^2$ |
+| ------------- | --------|-------|------|
+| CUDA          | [fill]  | 3800  | 3600 |
+| HIP           | 800     | 1700  | 1700 |
+<br>
+(LDS)
 |Language/DIM   | 512 $^2$    | 1024 $^2$ | 2048 $^2$ |
 | ------------- | --------|-------|------|
 | CUDA          | [fill]  | 3800  | 3600 |
