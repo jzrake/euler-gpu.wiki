@@ -21,17 +21,18 @@ hipDeviceSyncrhonize();
 from the fold iterations. 
 <br>
 [Cuda = V100, HIP = Mi50]
+<br>
 Performance Table (FPZ)
-|Language/DIM   | 512   | 1024  | 2048 |
+|Language/DIM   | 2$^16$   | 2$^20$  | $2^24$ |
 | ------------- | ------|-------|------|
 | CUDA          | fill  | fill  | fill |
-| HIP           | fill  | fill  | fill |
+| HIP           | 4969  | fill  | fill |
 
 Performance Table (LDS)
-|Language/DIM   | 512   | 1024  | 2048 |
+|Language/DIM   | 2$^16$   | 2$^20$  | 2$^24$ |
 | ------------- | ------|-------|------|
 | CUDA          | fill  | fill  | fill |
-| HIP           | fill  | fill  | fill |
+| HIP           | 5429  | fill  | fill |
 
 ## **2D**
 The 2D version that uses the flux buffer goes from 260 -> 460 Mzps when
