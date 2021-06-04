@@ -30,6 +30,7 @@ Performance Table (FPZ) -- All speeds given in one million zones per second
 
 <br>
 `Array_size = 2e24 total zones`
+
 `nBlocks    = 8 x 8 = 64 total blocks`
 
 |Code/Machine   | V100   | P100  | Mi50 | Mi100  |
