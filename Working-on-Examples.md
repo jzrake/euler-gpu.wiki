@@ -34,14 +34,16 @@ Performance Table (FPZ) -- All speeds given in one million zones per second
 
 `nBlocks    = 8 x 8 = 64 total blocks`
 
-|Code/Machine   | V100   | P100  | Mi50 | Mi100  |
-| ------------- | -------|-------|------|--------| 
-| 1D FPF        | 2870   | fill  | 4300 |        |
-| 1D FPZ        | 4340   | fill  | fill |        |
-| 1D LDS        | 4220   |       |      |        |
-| 2D FPF        | 1320   |       |      |        |
-| 2D FPZ        | *3160 - 3880  |       |      |        |
-| 2D LDS        |        |       |      |        |
+`Git SHA = 7ea253e18`
+
+|Code/Machine   | V100           | P100  | Mi50 | Mi100  |
+| ------------- | -------------- |-------|------|--------| 
+| 1D FPF        | 2870           | fill  | 4300 |        |
+| 1D FPZ        | 4340           | fill  | fill |        |
+| 1D LDS        | 4220           |       |      |        |
+| 2D FPF        | 1320           |       |      |        |
+| 2D FPZ        | *3160 - 3880   |       |      |        |
+| 2D LDS        | *3300 - 4100   |       |      |        |
 
 * indicates a run where the performance increased from this initial benchmark values
 <br>
