@@ -28,6 +28,20 @@ Performance Table (FPZ) -- All speeds given in one million zones per second
 | CUDA          | 3000  | fill  | 4300 |
 | HIP           | 4969  | fill  | fill |
 
+<br>
+`Array_size = 2e24 total zones`
+`nBlocks    = 8 x 8 = 64 total blocks`
+|Language/DIM   | V100   | P100  | Mi50 | Mi100 |
+| ------------- | -------|-------|------|--------| 
+| 1D FPF        | 2870   | fill  | 4300 |        |
+| 1D FPZ        | 4340   | fill  | fill |        |
+| 1D LDS        | 4220   |       |      |        |
+| 2D FPF        | 1320   |       |      |        |
+| 2D FPZ        | *3160  |       |      |        |
+| 2D LDS        |        |       |      |        |
+
+* indicates a run where the performance increased from this initial benchmark values
+<br>
 Performance Table (LDS)
 |Language/DIM   | 2$^16$   | 2$^20$  | 2$^24$ |
 | ------------- | ------|-------|------|
