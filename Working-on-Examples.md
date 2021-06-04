@@ -25,7 +25,7 @@ from the fold iterations.
 Performance Table (FPZ) -- All speeds given in one million zones per second
 |Language/DIM   | 2$^16$   | 2$^20$  | $2^24$ |
 | ------------- | ------|-------|------|
-| CUDA          | fill  | fill  | fill |
+| CUDA          | 3000  | fill  | 4300 |
 | HIP           | 4969  | fill  | fill |
 
 Performance Table (LDS)
