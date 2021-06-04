@@ -38,14 +38,16 @@ Performance Table (FPZ) -- All speeds given in one million zones per second
 
 |Code/Machine   | V100           | P100  | Mi50 | Mi100  |
 | ------------- | -------------- |-------|------|--------| 
-| 1D FPF        | 2870           | fill  | 4300 |        |
-| 1D FPZ        | 4340           | fill  | fill |        |
-| 1D LDS        | 4220           |       |      |        |
-| 2D FPF        | 1320           |       |      |        |
-| 2D FPZ        | *3160 - 3880   |       |      |        |
-| 2D LDS        | *3300 - 4100   |       |      |        |
+| 1D FPF        | 2870           | fill  | 1920 |        |
+| 1D FPZ        | 4340           | fill  | 5330 |        |
+| 1D LDS        | 4220           |       | 5670 |        |
+| 2D FPF        | 1320           |       | 980  |        |
+| 2D FPZ        | *3160 - 3880   |       | 1760 |        |
+| 2D LDS        | *3300 - 4100   |       | 1830 |        |
 
 * indicates a run where the performance increased from this initial benchmark values
+* Note that the HIP language is very sensitive to the order of coalesced reads
+in the thread arrays. 
 <br>
 Performance Table (LDS)
 |Language/DIM   | 2$^16$   | 2$^20$  | 2$^24$ |
